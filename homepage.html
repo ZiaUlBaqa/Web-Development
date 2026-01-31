@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Simple Webpage</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+
+        header {
+            background-color: #ffffff;
+            padding: 10px;
+            text-align: center;
+            border-radius: 5px;
+            margin-bottom: 20px;
+        }
+
+        nav a {
+            margin: 0 10px;
+            text-decoration: none;
+            color: #0066cc;
+        }
+
+        section {
+            background-color: #ffffff;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+        }
+
+        img {
+            width: 120px;
+            margin: 5px;
+            border: 1px solid #ccc;
+        }
+
+        form {
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav>
+            <a href="#index">Index</a>
+            <a href="#feedback">Feedback</a>
+        </nav>
+    </header>
+
+    <!-- Gallery -->
+    <section>
+        <h2>Image Gallery</h2>
+        <button>Random Button</button>
+        <br>
+
+        <a href="random.html">
+            <img src="img1.jpg" alt="Image 1">
+        </a>
+        <img src="img2.jpg" alt="Image 2">
+        <img src="img3.jpg" alt="Image 3">
+        <img src="img4.jpg" alt="Image 4">
+        <img src="img5.jpg" alt="Image 5">
+        <img src="img6.jpg" alt="Image 6">
+
+        <p>Simple SVG:</p>
+        <a href="feedback.html">
+        <svg width="100" height="100">
+            
+            <circle cx="50" cy="50" r="40" fill="blue"  />
+            
+        </svg>
+        </a>
+    </section>
+
+    <!-- Index Section -->
+    <section id="index">
+        <h2>Index</h2>
+        <p>This section contains basic text and links.</p>
+
+        <nav>
+            <a href="#">Hello</a>
+            <a href="#">Hi</a>
+        </nav>
+
+        <article>
+            <p>This is a simple article paragraph.</p>
+        </article>
+    </section>
+
+    <!-- Feedback Section -->
+    <section id="feedback">
+        <h2>Feedback Form</h2>
+
+        <form>
+            <p>Favorite Language:</p>
+            <input type="radio" id="html" name="fav_language">
+            <label for="html">HTML</label><br>
+
+            <input type="radio" id="css" name="fav_language">
+            <label for="css">CSS</label><br>
+
+            <input type="radio" id="javascript" name="fav_language">
+            <label for="javascript">JavaScript</label><br><br>
+
+            <p>Vehicles You Own:</p>
+            <input type="checkbox" id="bike">
+            <label for="bike">Bike</label><br>
+
+            <input type="checkbox" id="car">
+            <label for="car">Car</label><br>
+
+            <input type="checkbox" id="boat">
+            <label for="boat">Boat</label>
+        </form>
+    </section>
+
+</body>
+</html>
